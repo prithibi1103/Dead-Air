@@ -1,5 +1,9 @@
 sceneSetups:
+<<<<<<< HEAD
 - path: Assets/RPG_FPS_game_assets_industrial/Map_v1.unity
+=======
+- path: Assets/DEAD AIR/Scenes/MainMenu.unity
+>>>>>>> main
   isLoaded: 1
   isActive: 1
   isSubScene: 0
